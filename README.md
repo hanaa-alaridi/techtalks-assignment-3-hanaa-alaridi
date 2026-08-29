@@ -1,1 +1,0 @@
-# TechTalks Assignment 3
